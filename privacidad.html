@@ -10,9 +10,8 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="favicon.ico?v=2" sizes="any">
   <link rel="apple-touch-icon" href="icon-180.png?v=2">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css?v=1">
   <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body class="v2">
@@ -61,15 +60,16 @@
     </section>
     <section class="section tight">
       <div class="wrap legal">
-        <span class="updated">Última actualización: noviembre de 2026</span>
+        <span class="updated">Última actualización: diciembre de 2026</span>
 
         <h2>1. Responsable del tratamiento</h2>
         <p>Rubén Hernández Gallego, bajo el nombre comercial «Lace» (<span class="pending">NIF pendiente de publicar</span>), contacto: <a href="mailto:lacespaindev@gmail.com">lacespaindev@gmail.com</a>.</p>
 
         <h2>2. Qué datos se tratan</h2>
         <ul>
-          <li><strong>Datos de navegación:</strong> al cargar esta web se solicitan tipografías a Google Fonts, lo que implica que el navegador envía la dirección IP del visitante a los servidores de Google.</li>
+          <li><strong>Datos de navegación:</strong> las tipografías se sirven desde este mismo dominio, sin llamadas a Google. Como en cualquier web, el servicio de alojamiento (GitHub Pages) puede registrar la dirección IP del visitante por motivos técnicos y de seguridad.</li>
           <li><strong>Datos que facilitas voluntariamente:</strong> si escribes por el botón de WhatsApp o rellenas el formulario de contacto, tratamos tu nombre, teléfono o email y el contenido del mensaje para poder responderte.</li>
+          <li><strong>Chat de la portada:</strong> si lo usas, tratamos los mensajes que escribas para responderte y los conservamos para mejorar el servicio. No escribas en él datos personales sensibles ni de terceros.</li>
         </ul>
         <p>Este sitio no utiliza formularios que recojan datos de pago ni analítica de seguimiento propia.</p>
 
@@ -82,7 +82,8 @@
         <h2>5. Destinatarios y terceros</h2>
         <p>No se venden ni cede datos a terceros con fines comerciales. Se utilizan los siguientes servicios de terceros, que actúan como encargados o receptores técnicos de datos:</p>
         <ul>
-          <li><strong>Google Fonts</strong> (tipografías) — recibe la IP del visitante.</li>
+          <li><strong>GitHub Pages (Microsoft)</strong> — aloja la web y puede registrar la IP del visitante con fines técnicos.</li>
+          <li><strong>Cloudflare y el proveedor del modelo de IA del chat</strong> — procesan los mensajes que escribes en el chat de la portada para generar la respuesta.</li>
           <li><strong>WhatsApp (Meta)</strong> — gestiona los mensajes que envías por ese canal, según su propia política de privacidad.</li>
         </ul>
 
