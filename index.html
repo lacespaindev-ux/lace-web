@@ -4,83 +4,112 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Webs y automatizaciones de WhatsApp para bares, barberías, clínicas y negocios locales. Te preparo una muestra gratis con tu negocio. Pago único, sin cuotas.">
+  <meta name="description" content="Webs y automatizaciones de WhatsApp para bares, barberías, clínicas y negocios locales. Precio cerrado, pago único, sin cuotas.">
   <title>Lace — Webs y automatizaciones para negocios locales</title>
   <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="favicon.ico?v=3" sizes="any">
   <link rel="apple-touch-icon" href="icon-180.png?v=3">
   <link rel="preload" href="fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="fonts.css?v=2">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body class="v2 home">
+  <div class="intro" aria-hidden="true"><svg class="brand-mark" viewBox="0 0 100 94"><path pathLength="1" d="M12 72C34 66 63 44 64 23C65 8 47 6 41 27C35 49 40 87 61 87C73 87 81 78 89 68"/></svg><p>Tu negocio ya tiene <em>su sitio.</em></p></div>
+  <script>try{if(sessionStorage.getItem('laceIntro'))document.body.classList.add('no-intro');else sessionStorage.setItem('laceIntro','1')}catch(e){}</script>
   <!--NAV-->
   <header class="topbar">
     <div class="wrap nav">
       <a class="brand" href="index.html" aria-label="Lace, inicio"><svg class="brand-mark" viewBox="0 0 100 94" aria-hidden="true"><path d="M12 72C34 66 63 44 64 23C65 8 47 6 41 27C35 49 40 87 61 87C73 87 81 78 89 68"/></svg>lace</a>
-      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
-        <div class="nav-drop" id="navDrop">
-          <button class="nav-drop-btn" id="navDropBtn" type="button" aria-expanded="false" aria-controls="megaMenu">Servicios <span aria-hidden="true">▾</span></button>
-          <div class="mega" id="megaMenu">
-            <div class="mega-col">
-              <p class="mega-title">Que te encuentren</p>
-              <a href="webs.html"><b>Página web</b><span>Carta, horario y mapa, pensada para el móvil</span></a>
-              <a href="webs.html#en-directo"><b>Webs en directo</b><span>Mira una muestra real dentro de un móvil</span></a>
-              <a href="auditoria.html"><b>Auditoría gratis</b><span>7 preguntas: qué te falla y cómo arreglarlo</span></a>
-            </div>
-            <div class="mega-col">
-              <p class="mega-title">Que te escriban</p>
-              <a href="webs.html"><b>Botón de WhatsApp</b><span>El cliente te escribe o llama en un toque</span></a>
-              <a href="automatizaciones.html"><b>Respuestas automáticas</b><span>Horarios, precios y dudas de siempre</span></a>
-            </div>
-            <div class="mega-col">
-              <p class="mega-title">Que vuelvan</p>
-              <a href="automatizaciones.html"><b>Recordatorios de citas</b><span>Menos huecos perdidos en tu agenda</span></a>
-              <a href="automatizaciones.html"><b>Automatizaciones a medida</b><span>Una semana de prueba gratis</span></a>
-            </div>
-          </div>
-        </div>
-        <a href="trabajos.html">Trabajos</a>
-        <a href="index.html#como-trabajo">Cómo trabajo</a>
-        <a href="quienes-somos.html">Quiénes somos</a>
-        <a href="contacto.html">Contacto</a>
-      </nav>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span><span></span></button>
-      <a class="nav-cta" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20muestra%20gratis%20para%20mi%20negocio">Muestra gratis</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span></button>
     </div>
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <div class="menu-list">
+        <a href="webs.html"><i>01</i>Páginas web</a>
+        <a href="automatizaciones.html"><i>02</i>Automatizaciones</a>
+        <a href="auditoria.html"><i>03</i>Auditoría gratis</a>
+        <a href="trabajos.html"><i>04</i>Trabajos</a>
+        <a href="index.html#como-trabajo"><i>05</i>Cómo trabajo</a>
+        <a href="quienes-somos.html"><i>06</i>Quiénes somos</a>
+        <a href="contacto.html"><i>07</i>Contacto</a>
+        <p>WhatsApp 614 44 38 90 · lacespaindev@gmail.com</p>
+      </div>
+    </nav>
     <div class="thread" aria-hidden="true"><i id="threadBar"></i></div>
   </header>
   <!--/NAV-->
 
   <main>
-    <!-- 1. Portada centrada con gancho y móvil -->
-    <section class="v2-hero">
-      <div class="wrap v2-hero-inner">
-        <h1>La forma más fácil de que tu negocio <em>consiga clientes en internet.</em></h1>
-        <p class="v2-lead">Webs y WhatsApp automático para bares, barberías, clínicas y tiendas de barrio. Dime cómo se llama tu negocio y te preparo una muestra gratis.</p>
-        <form class="hook" id="hookForm" autocomplete="off">
-          <label class="sr-only" for="hookName">Nombre de tu negocio</label>
-          <input id="hookName" name="negocio" type="text" placeholder="Nombre de tu negocio" maxlength="80" required>
-          <button type="submit">Quiero mi muestra gratis</button>
-        </form>
-        <p class="hook-note">Se abre WhatsApp con tu mensaje listo. Sin compromiso.</p>
+    <!-- 1. Universo: elegir por dónde entrar -->
+    <section class="uni">
+      <p class="uni-corner l">Estudio independiente<br>Madrid</p>
+      <p class="uni-corner r">Web · WhatsApp · IA</p>
+      <div class="uni-head">
+        <h1>Tu negocio de barrio, <em>en internet</em></h1>
+        <p class="uni-sub">y tu WhatsApp contestando solo</p>
+        <p class="uni-lead">Webs y automatizaciones para bares, barberías, clínicas y tiendas, para que te encuentren y te escriban.</p>
+        <a class="uni-pill" href="auditoria.html"><i></i>Comprueba gratis cómo te ven <span aria-hidden="true">↗</span></a>
+        <p class="uni-pick">Elige por dónde entrar</p>
+      </div>
+      <div class="orbs">
+        <a class="orb o1" href="webs.html">
+          <span class="orb-ring"><span class="orb-art "><img src="img/trabajos/quilombo-1.webp" alt="" width="840" height="564"></span><i>01</i></span>
+          <b>Páginas web</b><small>Pago único</small>
+        </a>
+        <a class="orb o2" href="automatizaciones.html">
+          <span class="orb-ring"><span class="orb-art art-msg"><em>¿Abrís hoy?</em><em>Sí, hasta la 1</em></span><i>02</i></span>
+          <b>WhatsApp automático</b><small>Contesta solo</small>
+        </a>
+        <a class="orb o3" href="auditoria.html">
+          <span class="orb-ring"><span class="orb-art art-score"><svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="24"/><circle class="arco" cx="30" cy="30" r="24"/></svg><em>/100</em></span><i>03</i></span>
+          <b>Auditoría</b><small>Gratis · 2 minutos</small>
+        </a>
+        <a class="orb o4" href="trabajos.html">
+          <span class="orb-ring"><span class="orb-art "><img src="img/trabajos/parada-1.webp" alt="" width="840" height="564"></span><i>04</i></span>
+          <b>Trabajos</b><small>Webs de clientes</small>
+        </a>
+        <a class="orb o5" href="quienes-somos.html">
+          <span class="orb-ring"><span class="orb-art art-logo"><svg class="brand-mark" viewBox="0 0 100 94"><path d="M12 72C34 66 63 44 64 23C65 8 47 6 41 27C35 49 40 87 61 87C73 87 81 78 89 68"/></svg></span><i>05</i></span>
+          <b>Quiénes somos</b><small>Lace · Madrid</small>
+        </a>
+        <a class="orb o6" href="contacto.html">
+          <span class="orb-ring"><span class="orb-art "><img src="img/trabajos/campana-1.webp" alt="" width="840" height="564"></span><i>06</i></span>
+          <b>Contacto</b><small>WhatsApp o email</small>
+        </a>
+      </div>
+      <a class="uni-talk" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20hablar%20sobre%20mi%20negocio">Hablemos <span aria-hidden="true">↗</span></a>
+    </section>
 
+    <!-- 2. Qué hacemos -->
+    <section class="que">
+      <div class="que-in">
+        <p class="tp-kicker">Qué hacemos</p>
+        <p class="que-text">Lace hace webs a medida para negocios locales: pensadas para el móvil, con tu carta o tus servicios, el horario, el mapa y un botón para escribirte. Y automatiza las respuestas y recordatorios de WhatsApp. Precio cerrado antes de empezar y un solo pago.</p>
+        <a class="tp-link" href="webs.html">Cómo son las webs ↗</a>
       </div>
-      <div class="arc" data-arc>
-      <div class="arc-stage">
-        <a class="arc-card" href="https://lacampanaasadorelboalo.com/" target="_blank" rel="noopener" data-name="La Campana Asador" data-kind="Asador · El Boalo"><img src="img/trabajos/campana-1.webp" width="840" height="564" alt="Web de La Campana Asador, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://laparadadehoyo.com/" target="_blank" rel="noopener" data-name="La Parada de Hoyo" data-kind="Bar · Hoyo de Manzanares"><img src="img/trabajos/parada-1.webp" width="840" height="564" alt="Web de La Parada de Hoyo, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://barelquilombo.com/" target="_blank" rel="noopener" data-name="El Quilombo" data-kind="Bar · El Boalo"><img src="img/trabajos/quilombo-1.webp" width="840" height="564" alt="Web de El Quilombo, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://lacampanaasadorelboalo.com/" target="_blank" rel="noopener" data-name="La Campana Asador" data-kind="Asador · El Boalo"><img src="img/trabajos/campana-2.webp" width="840" height="564" alt="Web de La Campana Asador, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://laparadadehoyo.com/" target="_blank" rel="noopener" data-name="La Parada de Hoyo" data-kind="Bar · Hoyo de Manzanares"><img src="img/trabajos/parada-2.webp" width="840" height="564" alt="Web de La Parada de Hoyo, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://barelquilombo.com/" target="_blank" rel="noopener" data-name="El Quilombo" data-kind="Bar · El Boalo"><img src="img/trabajos/quilombo-2.webp" width="840" height="564" alt="Web de El Quilombo, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://lacampanaasadorelboalo.com/" target="_blank" rel="noopener" data-name="La Campana Asador" data-kind="Asador · El Boalo"><img src="img/trabajos/campana-3.webp" width="840" height="564" alt="Web de La Campana Asador, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://laparadadehoyo.com/" target="_blank" rel="noopener" data-name="La Parada de Hoyo" data-kind="Bar · Hoyo de Manzanares"><img src="img/trabajos/parada-3.webp" width="840" height="564" alt="Web de La Parada de Hoyo, hecha por Lace" draggable="false"></a>
-        <a class="arc-card" href="https://barelquilombo.com/" target="_blank" rel="noopener" data-name="El Quilombo" data-kind="Bar · El Boalo"><img src="img/trabajos/quilombo-3.webp" width="840" height="564" alt="Web de El Quilombo, hecha por Lace" draggable="false"></a>
+    </section>
+
+    <!-- 3. Trabajos -->
+    <section class="wk-sec" id="casos">
+      <div class="wrap">
+        <p class="tp-kicker">Webs de clientes</p>
+        <h2 class="v2-h2">Trabajos que <em>puedes abrir ahora.</em></h2>
+        <p class="wk-lead">Negocios reales con su web publicada. Pulsa una para verla.</p>
       </div>
-      <p class="arc-name" aria-live="off"><b></b><span></span></p>
-      <p class="arc-hint">Arrastra · pulsa una para verla</p>
-    </div>
+      <div class="wk-rail">
+        <a class="wk" href="https://barelquilombo.com/" target="_blank" rel="noopener">
+          <span class="wk-img"><img src="img/trabajos/quilombo-1.webp" width="840" height="564" loading="lazy" alt="Web de El Quilombo, hecha por Lace"><span class="wk-dom">barelquilombo.com ↗</span></span>
+          <span class="wk-body"><b>El Quilombo</b><small>Bar · El Boalo</small><span>Carta siempre al día y pedidos por WhatsApp.</span></span>
+        </a>
+        <a class="wk" href="https://laparadadehoyo.com/" target="_blank" rel="noopener">
+          <span class="wk-img"><img src="img/trabajos/parada-1.webp" width="840" height="564" loading="lazy" alt="Web de La Parada de Hoyo, hecha por Lace"><span class="wk-dom">laparadadehoyo.com ↗</span></span>
+          <span class="wk-body"><b>La Parada de Hoyo</b><small>Bar · Hoyo de Manzanares</small><span>Carta con precios, reservas por WhatsApp y QR para las mesas.</span></span>
+        </a>
+        <a class="wk" href="https://lacampanaasadorelboalo.com/" target="_blank" rel="noopener">
+          <span class="wk-img"><img src="img/trabajos/campana-1.webp" width="840" height="564" loading="lazy" alt="Web de La Campana Asador, hecha por Lace"><span class="wk-dom">lacampanaasadorelboalo.com ↗</span></span>
+          <span class="wk-body"><b>La Campana Asador</b><small>Asador · El Boalo</small><span>Carta, reservas y cómo llegar.</span></span>
+        </a>
+      </div>
+      <p class="wk-more"><a class="button secondary" href="trabajos.html">Verlas en el móvil</a></p>
     </section>
 
     <!-- 2. Carrusel de cifras -->
@@ -88,14 +117,12 @@
       <h2 class="marquee-title">Lo que te llevas <em>con Lace</em></h2>
       <div class="marquee">
         <div class="marquee-track">
-          <article class="m-card"><b>0 €</b><span>por la muestra de tu web</span><small>La ves terminada antes de pagar</small></article>
           <article class="m-card"><b>15 min</b><span>para contarme tu negocio</span><small>Por WhatsApp, llamada o en persona</small></article>
           <article class="m-card"><b>7 días</b><span>de prueba gratis</span><small>En cualquier automatización</small></article>
           <article class="m-card"><b>0 €/mes</b><span>sin cuotas ni permanencia</span><small>Pagas una vez y es tuyo</small></article>
           <article class="m-card"><b>1 toque</b><span>para que te escriban</span><small>Botón de WhatsApp en cada pantalla</small></article>
           <article class="m-card"><b>100%</b><span>pensada para el móvil</span><small>Donde te buscan tus clientes</small></article>
           <article class="m-card"><b>1 persona</b><span>de principio a fin</span><small>Hablas siempre con Rubén</small></article>
-          <article class="m-card" aria-hidden="true"><b>0 €</b><span>por la muestra de tu web</span><small>La ves terminada antes de pagar</small></article>
           <article class="m-card" aria-hidden="true"><b>15 min</b><span>para contarme tu negocio</span><small>Por WhatsApp, llamada o en persona</small></article>
           <article class="m-card" aria-hidden="true"><b>7 días</b><span>de prueba gratis</span><small>En cualquier automatización</small></article>
           <article class="m-card" aria-hidden="true"><b>0 €/mes</b><span>sin cuotas ni permanencia</span><small>Pagas una vez y es tuyo</small></article>
@@ -188,7 +215,7 @@
             <div class="sample-questions" aria-label="Preguntas de ejemplo">
               <button class="chip" type="button" data-q="¿Cuánto cuesta una web para mi bar?">¿Cuánto cuesta una web?</button>
               <button class="chip" type="button" data-q="¿Podéis enviar recordatorios de citas por WhatsApp?">¿Recordatorios?</button>
-              <button class="chip" type="button" data-q="¿Cómo funciona la muestra gratis?">¿Cómo funciona?</button>
+              <button class="chip" type="button" data-q="¿Cómo trabajáis?">¿Cómo trabajáis?</button>
             </div>
             <form class="chat-form" id="demoForm">
               <label class="sr-only" for="demoInput">Escribe tu mensaje</label>
@@ -225,53 +252,12 @@
       </div>
     </section>
 
-    <!-- 6. Webs en directo (caso) -->
-    <section class="v2-sec soft" id="casos">
-      <div class="wrap">
-        <h2 class="v2-h2 center">Así quedan <em>las webs que hacemos</em></h2>
-        <article class="case">
-          <div class="case-media">
-            <div class="case-browser"><div class="cb-bar"><i></i><i></i><i></i><span>barelquilombo.com</span></div><img class="cb-shot" src="img/trabajos/quilombo-1.webp" width="840" height="564" loading="lazy" alt=""></div>
-          </div>
-          <div class="case-copy">
-            <p class="tp-kicker">Cliente · Bar en El Boalo</p>
-            <blockquote>«Un bar de empanadas que solo tenía su ficha de Google y la carta en una pizarra. Ahora tiene web propia y los pedidos le llegan por WhatsApp.»</blockquote>
-            <p class="case-by">Rubén, Lace</p>
-            <ul class="case-stats"><li><b>Carta</b><span>siempre actualizada</span></li><li><b>1 toque</b><span>para pedir por WhatsApp</span></li></ul>
-            <div class="case-actions"><a class="button" href="https://barelquilombo.com/" target="_blank" rel="noopener">Ver la web ↗</a><a class="button secondary" href="trabajos.html">Ver nuestros trabajos</a></div>
-          </div>
-        </article>
-        <article class="case">
-          <div class="case-media">
-            <div class="case-browser"><div class="cb-bar"><i></i><i></i><i></i><span>laparadadehoyo.com</span></div><img class="cb-shot" src="img/trabajos/parada-1.webp" width="840" height="564" loading="lazy" alt=""></div>
-          </div>
-          <div class="case-copy">
-            <p class="tp-kicker">Cliente · Bar en Hoyo de Manzanares</p>
-            <p class="case-desc">Bar de familia recién reformado, con carta y precios, reservas por WhatsApp, reseñas de Google y QR para las mesas.</p>
-            <ul class="case-stats"><li><b>Reservas</b><span>por WhatsApp</span></li><li><b>QR</b><span>en cada mesa</span></li></ul>
-            <div class="case-actions"><a class="button" href="https://laparadadehoyo.com/" target="_blank" rel="noopener">Ver la web ↗</a><a class="button secondary" href="trabajos.html#la-parada-de-hoyo">Verla en el móvil</a></div>
-          </div>
-        </article>
-        <article class="case">
-          <div class="case-media">
-            <div class="case-browser"><div class="cb-bar"><i></i><i></i><i></i><span>lacampanaasadorelboalo.com</span></div><img class="cb-shot" src="img/trabajos/campana-1.webp" width="840" height="564" loading="lazy" alt=""></div>
-          </div>
-          <div class="case-copy">
-            <p class="tp-kicker">Cliente · Asador en El Boalo</p>
-            <p class="case-desc">Asador en la plaza de El Boalo, con brasa, horno de leña y terraza con vistas a La Pedriza. Carta, reservas y cómo llegar.</p>
-            <ul class="case-stats"><li><b>Carta</b><span>y reservas</span></li><li><b>Mapa</b><span>cómo llegar</span></li></ul>
-            <div class="case-actions"><a class="button" href="https://lacampanaasadorelboalo.com/" target="_blank" rel="noopener">Ver la web ↗</a><a class="button secondary" href="trabajos.html#la-campana-asador">Verla en el móvil</a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <!-- 7. Tres creencias -->
     <section class="v2-sec" id="lo-que-creemos">
       <div class="wrap">
         <h2 class="v2-h2 center">Tres cosas <em>en las que creemos</em></h2>
         <div class="beliefs3">
-          <article><h3>Primero lo ves, luego decides.</h3><p>Nadie debería pagar por adelantado algo que no ha visto. Te enseñamos tu web o tu sistema funcionando antes de hablar de dinero.</p></article>
+          <article><h3>El precio, antes de empezar.</h3><p>Te decimos qué vamos a hacer y cuánto cuesta antes de tocar nada. Sin sorpresas al final.</p></article>
           <article><h3>Un pago y es tuyo.</h3><p>Sin cuotas mensuales que no sabes para qué son. Los cambios pequeños, como la carta, el horario o unas fotos nuevas, van incluidos.</p></article>
           <article><h3>Lo útil antes que lo bonito.</h3><p>Cada cosa que hacemos tiene que traerte clientes o ahorrarte tiempo. Si no lo hace, no te la vendemos.</p></article>
         </div>
@@ -284,8 +270,8 @@
         <h2 class="v2-h2 center">De la primera charla <em>a tu web en marcha</em></h2>
         <div class="steps3">
           <article><span class="s-num">1</span><h3>Hablamos 15 minutos</h3><p>Por WhatsApp, llamada o en persona si estás cerca. Me cuentas qué necesitas.</p></article>
-          <article><span class="s-num">2</span><h3>Te preparo una muestra</h3><p>La web terminada o el sistema funcionando, gratis y antes de que decidas nada.</p></article>
-          <article><span class="s-num">3</span><h3>Decides tú</h3><p>Te digo el precio cerrado. Si te convence, pagas una vez; si no te sirve, no pagas.</p></article>
+          <article><span class="s-num">2</span><h3>Precio cerrado</h3><p>Te digo qué voy a hacer, cuánto cuesta y en qué plazo, antes de empezar.</p></article>
+          <article><span class="s-num">3</span><h3>La montamos</h3><p>La revisas desde el móvil, hacemos los cambios y la publicamos.</p></article>
         </div>
       </div>
     </section>
@@ -309,14 +295,14 @@
       <div class="wrap final-grid">
         <div class="final-copy">
           <h2>La forma más fácil de conseguir clientes <em>para tu negocio.</em></h2>
-          <div class="actions"><a class="button light" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20muestra%20gratis%20para%20mi%20negocio">Pedir mi muestra gratis</a><a class="button ghost" href="index.html#como-trabajo">Ver cómo funciona</a></div>
+          <div class="actions"><a class="button light" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20hablar%20sobre%20mi%20negocio">Hablemos</a><a class="button ghost" href="index.html#como-trabajo">Ver cómo funciona</a></div>
           <p class="final-num">WhatsApp de Lace: <b>614 44 38 90</b></p>
         </div>
         <div class="final-phone" aria-hidden="true">
           <div class="mini-phone">
             <div class="mp-head"><span class="mc-av">L</span><b>Lace</b><small>en línea</small></div>
-            <div class="mc-msg in">Hola, quiero una muestra gratis para mi negocio: Bar La Plaza.</div>
-            <div class="mc-msg out">¡Hola! Soy Rubén. Me pongo con ella y te la paso hoy mismo 😊</div>
+            <div class="mc-msg in">Hola, quiero una web para mi negocio: Bar La Plaza.</div>
+            <div class="mc-msg out">¡Hola! Soy Rubén. Cuéntame qué necesitas y te digo precio y plazo 😊</div>
           </div>
         </div>
       </div>
@@ -326,7 +312,7 @@
   <!--FOOTER-->
   <footer class="mega-footer">
     <div class="wrap mf-grid">
-      <div class="mf-brand"><a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 100 94" aria-hidden="true"><path d="M12 72C34 66 63 44 64 23C65 8 47 6 41 27C35 49 40 87 61 87C73 87 81 78 89 68"/></svg>lace</a><p>Webs y automatizaciones para negocios locales.</p><a class="button" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20muestra%20gratis%20para%20mi%20negocio">Muestra gratis</a></div>
+      <div class="mf-brand"><a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 100 94" aria-hidden="true"><path d="M12 72C34 66 63 44 64 23C65 8 47 6 41 27C35 49 40 87 61 87C73 87 81 78 89 68"/></svg>lace</a><p>Webs y automatizaciones para negocios locales.</p><a class="button" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20hablar%20sobre%20mi%20negocio">Hablemos</a></div>
       <div><p class="mf-title">Que te encuentren</p><a href="webs.html">Página web</a><a href="webs.html#en-directo">Webs en directo</a><a href="auditoria.html">Auditoría gratis</a></div>
       <div><p class="mf-title">Que te escriban y vuelvan</p><a href="automatizaciones.html">Respuestas automáticas</a><a href="automatizaciones.html">Recordatorios de citas</a><a href="automatizaciones.html">Automatizaciones a medida</a></div>
       <div><p class="mf-title">Lace</p><a href="trabajos.html">Trabajos</a><a href="quienes-somos.html">Quiénes somos</a><a href="index.html#como-trabajo">Cómo trabajo</a><a href="contacto.html">Contacto</a></div>
@@ -336,6 +322,6 @@
   </footer>
   <!--/FOOTER-->
   <a class="wa-float" id="waFloat" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20hablar%20sobre%20mi%20negocio" aria-label="Escribir a Lace por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Escríbeme</span></a>
-  <script src="site.js?v=7"></script>
+  <script src="site.js?v=8"></script>
 </body>
 </html>

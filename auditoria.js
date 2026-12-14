@@ -69,7 +69,7 @@
         t: val === 1 ? "Tu web no está trabajando para ti" : "No tienes una web propia",
         why: "Quien te busca por primera vez mira el móvil antes de ir. Si no encuentra una web clara con lo básico, elige al de al lado.",
         diy: "Apunta en un papel lo que más te preguntan (horario, " + (type === "bar" ? "carta" : "precios") + ", dónde estás, cómo reservar). Eso es lo que tiene que tener tu web.",
-        lace: "Te hacemos la web con todo eso y te la enseñamos terminada antes de pagar.", link: "webs.html" },
+        lace: "Te hacemos la web con todo eso con el precio cerrado antes de empezar.", link: "webs.html" },
       google: {
         t: "Tu ficha de Google está floja",
         why: "La mayoría de " + c + "s nuevos te encuentran en Google Maps. Una ficha sin fotos ni horario transmite que el negocio está cerrado o descuidado.",
@@ -227,7 +227,7 @@
       (state.name ? "Negocio: " + state.name + " (" + tipo + ")\n" : "Tipo de negocio: " + tipo + "\n") +
       "Nota: " + pts + "/100\n" +
       (top.length ? "Lo que más me falla:\n" + top.map(function (g) { return "- " + fix(g.key, g.v, type).t; }).join("\n") + "\n" : "") +
-      "¿Me preparáis una muestra gratis?";
+      "¿Lo vemos?";
     $("audWa").href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(msg);
 
     $("audBar").style.width = "100%";

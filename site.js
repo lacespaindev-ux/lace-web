@@ -3,6 +3,7 @@
   var toggle = document.getElementById('menuToggle');
   var links = document.getElementById('navLinks');
   function setMenu(open) {
+    document.documentElement.classList.toggle('no-scroll', open);
     header.classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
@@ -141,49 +142,6 @@
   });
 })();
 
-/* Gancho de la portada: muestra gratis -> WhatsApp */
-(function () {
-  var f = document.getElementById('hookForm');
-  if (!f) return;
-  f.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var name = document.getElementById('hookName').value.trim();
-    var text = 'Hola Rubén, quiero una muestra gratis para mi negocio' + (name ? ': ' + name : '') + '.';
-    window.location.href = 'https://wa.me/34614443890?text=' + encodeURIComponent(text);
-  });
-})();
-
-/* Desplegable de servicios: hover + clic en escritorio, acordeón en el menú móvil */
-(function () {
-  var drop = document.getElementById('navDrop');
-  var btn = document.getElementById('navDropBtn');
-  if (!drop || !btn) return;
-  var hover = window.matchMedia('(hover: hover) and (min-width: 641px)');
-  var timer;
-  function set(open) {
-    clearTimeout(timer);
-    drop.classList.toggle('open', open);
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-  btn.addEventListener('click', function (e) {
-    e.stopPropagation();
-    // con ratón ya se abrió al pasar por encima: el clic no debe cerrarlo
-    if (hover.matches) set(true); else set(!drop.classList.contains('open'));
-  });
-  drop.addEventListener('mouseenter', function () { if (hover.matches) set(true); });
-  drop.addEventListener('mouseleave', function () {
-    if (!hover.matches) return;
-    clearTimeout(timer);
-    timer = setTimeout(function () { set(false); }, 250);
-  });
-  drop.addEventListener('focusout', function (e) { if (hover.matches && !drop.contains(e.relatedTarget)) set(false); });
-  document.addEventListener('click', function (e) { if (!drop.contains(e.target)) set(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { set(false); } });
-  // al cerrar el menú móvil, el acordeón vuelve a cerrarse
-  var toggle = document.getElementById('menuToggle');
-  if (toggle) toggle.addEventListener('click', function () { set(false); });
-})();
-
 /* Pestañas de beneficios */
 (function () {
   var tabs = document.querySelectorAll('.tabs .tab');
@@ -295,14 +253,10 @@
   lists.forEach(function (l) { io.observe(l); });
 })();
 
-/* Botón de WhatsApp con texto giratorio */
+/* Botón «Hablemos» */
 (function () {
   var wa = document.getElementById('waFloat');
   if (!wa) return;
-  var icon = wa.querySelector('svg');
-  var core = document.createElement('span'); core.className = 'core'; core.appendChild(icon);
-  wa.textContent = '';
-  wa.insertAdjacentHTML('afterbegin', '<svg class="ring" viewBox="0 0 104 104" aria-hidden="true"><path id="waPath" fill="none" d="M52 52m-40 0a40 40 0 1 1 80 0a40 40 0 1 1-80 0"/><text><textPath href="#waPath" textLength="248">ESCRÍBEME · MUESTRA GRATIS ·</textPath></text></svg>');
-  wa.appendChild(core);
-  wa.classList.add('wa-round');
+  wa.innerHTML = 'Hablemos <span aria-hidden="true">↗</span>';
+  wa.setAttribute('href', 'https://wa.me/34614443890?text=Hola%2C%20quiero%20hablar%20sobre%20mi%20negocio');
 })();
