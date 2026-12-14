@@ -4,7 +4,7 @@ Web de Lace, el negocio de Rubén (webs y automatizaciones para empresas y negoc
 
 ## Estructura
 - Páginas: `index.html`, `webs.html`, `automatizaciones.html`, `trabajos.html`, `quienes-somos.html`, `contacto.html`. Cabecera y pie están repetidos en cada página: un cambio de menú o pie va en todas.
-- `style.css` y `site.js` compartidos. Al cambiarlos, subir el `?v=N` de sus enlaces en todas las páginas para saltar la caché (`style.css` va por `v=16`, `site.js` por `v=11`).
+- `style.css` y `site.js` compartidos. Al cambiarlos, subir el `?v=N` de sus enlaces en todas las páginas para saltar la caché (`style.css` va por `v=16`, `site.js` por `v=12`).
 - `aviso-legal.html`, `privacidad.html`, `cookies.html`: páginas legales (LSSI/RGPD), enlazadas en el pie de todas las páginas (clase `.legal-foot-links`). El NIF y el domicilio del titular están marcados como pendientes (clase `.pending`) hasta que Rubén los facilite — no inventar esos datos.
 - Paleta: blanco y negro (`#fff`, `#0a0a0a`, grises); el único color son las webs de clientes y sus fotos. Logo: cordón en un trazo (`.brand-mark`) + «lace» en Archivo. Tipografías Instrument Serif (titulares, segunda parte en cursiva con <em>), Archivo y Space Mono.
 

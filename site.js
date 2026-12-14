@@ -116,7 +116,12 @@
     log.appendChild(typing); scrollBottom();
     var ctrl = new AbortController();
     var timer = setTimeout(function () { ctrl.abort(); }, 20000);
-    fetch(PROXY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: history.slice(-8), sessionId: sessionId }), signal: ctrl.signal })
+    var sent = history.slice(-8);
+    if (document.documentElement.lang === 'en') {
+      /* El proxy responde en español si no se le dice otra cosa; la nota solo viaja en la petición */
+      sent[sent.length - 1] = { role: 'user', content: q + '\n\n(The visitor is browsing the site in English. Reply in English.)' };
+    }
+    fetch(PROXY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: sent, sessionId: sessionId }), signal: ctrl.signal })
       .finally(function () { clearTimeout(timer); })
       .then(function (res) { return res.ok ? res.json() : null; })
       .then(function (data) { var reply = (data && data.reply) ? data.reply : FALLBACK; typing.remove(); addBubble(reply, ''); history.push({ role: 'assistant', content: reply }); })
