@@ -14,6 +14,8 @@ Web de Lace, el negocio de Rubén (webs y automatizaciones para empresas y negoc
 - Sin «muestra gratis»: no ofrecer muestra ni «lo ves antes de pagar» en la web de Lace; CTA «Hablemos». No inventar reseñas ni estrellas.
 - El ejemplo de la web en portada, en «Así quedan las webs» y en `webs.html#en-directo` es El Quilombo (antes El Mirador, ya retirado).
 - El móvil de muestra simula una pantalla de 430 px (`.phone-view iframe { width: 430px }` y `view.clientWidth / 430` en `site.js`), para que los botones de las webs de clientes salgan en línea.
+- Precios (14 dic 2026, decisión de Rubén): Web 350 €, Web + WhatsApp 450 €, A medida desde 750 €; pago único en 2 mitades, sin cuota mensual, precios sin IVA. Están en `webs.html`.
+- `webs.html` sigue la estructura de la página de webs de riverostudio.es (con textos propios): `webs.css` + `webs.js` (se carga después de `ui.js`). No pasa por `build_dark.py`. La estantería `.pw-rack` lleva un lomo `.web-pick` por cliente real; cada cliente nuevo añade el suyo. No prometer 3 diseños en 3 días, panel/métricas, reseñas o Instagram en vivo ni tienda online: Rubén no lo ha confirmado.
 - Contacto público de Lace: solo el WhatsApp 614 44 38 90. Nunca el número personal de Rubén.
 - El chat de la portada usa el proxy de Cloudflare `lace-chat-proxy`; nunca poner claves de API en el código.
 

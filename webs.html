@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Web a medida para tu negocio, pago único y sin cuotas. Carta o servicios, horario, mapa y botón de WhatsApp. Precio cerrado antes de empezar.">
+  <meta name="description" content="Página web para tu negocio desde 350 €, pago único en dos partes y sin cuota mensual. Carta o servicios, horario, mapa y botón de WhatsApp.">
   <title>Páginas web para empresas y negocios — Lace</title>
   <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="icon" href="favicon.ico?v=3" sizes="any">
@@ -13,6 +13,7 @@
   <link rel="stylesheet" href="fonts.css?v=2">
   <link rel="stylesheet" href="style.css?v=16">
   <link rel="stylesheet" href="dark.css?v=2">
+  <link rel="stylesheet" href="webs.css?v=1">
   <script>(function(d){try{var s=localStorage,q=new URLSearchParams(location.search).get('lang'),l=q||s.getItem('laceLang')||((navigator.language||'es').slice(0,2)==='es'?'es':'en');if(q)s.setItem('laceLang',q);if(s.getItem('laceTheme')==='dark')d.setAttribute('data-theme','dark');if(l==='en'&&!/aviso-legal|privacidad|cookies/.test(location.pathname)){d.lang='en';d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},1500)}}catch(e){}})(document.documentElement)</script>
 </head>
 <body class="v2">
@@ -36,94 +37,128 @@
     <div class="thread" aria-hidden="true"><i id="threadBar"></i></div>
   </header>
 
-  <main>
-    <section class="page-hero">
-      <div class="wrap">
-        <p class="eyebrow">Servicio 01 · Página web</p>
-        <h1>Tu negocio con <em>web propia</em>, lista para compartir.</h1>
-        <p class="lead">Una web sencilla y cuidada para que quien te encuentre en Google vea lo que ofreces, cuándo abres y cómo llegar, y pueda escribirte en un toque.</p>
-        <div class="price-tag"><b>Pago único</b><span>sin cuotas mensuales · precio cerrado antes de empezar</span></div>
-        <div class="actions"><a class="button" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20web%20para%20mi%20negocio">Quiero mi web <span aria-hidden="true">→</span></a><a class="button secondary" href="#en-directo">Ver un ejemplo real</a></div>
+  <main class="pw">
+    <div class="pw-load" aria-hidden="true"><div class="pw-orbit"><i></i><i></i><i></i><i></i><svg class="brand-mark" viewBox="0 0 100 94"><path d="M12 72C34 66 63 44 64 23C65 8 47 6 41 27C35 49 40 87 61 87C73 87 81 78 89 68"/></svg></div><p>lace</p><span></span><small>Cargando</small></div>
+
+    <section class="pw-hero">
+      <div class="pw-floats" aria-hidden="true"><img src="img/trabajos/parada-1.webp" alt="" data-speed="-.18"><img src="img/trabajos/campana-1.webp" alt="" data-speed=".12"><img src="img/trabajos/quilombo-1.webp" alt="" data-speed="-.08"></div>
+      <p class="pw-kicker">Páginas web</p>
+      <h1><span>Bonita no basta.</span><span class="out">Tiene que traerte gente.</span></h1>
+      <div class="pw-glass">
+        <p class="pw-from-line">Desde 350 €</p>
+        <p>Pago único en 2 partes: 175 € al empezar y 175 € cuando apruebas la web y se publica.</p>
+        <p class="pw-small">Sin cuota mensual · precios sin IVA</p>
+        <a class="pw-btn solid" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20web%20para%20mi%20negocio">Escríbenos por WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <a class="pw-down" href="#en-directo">Ver el trabajo <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="pw-manifesto">
+      <p class="pw-words">Una web no termina cuando se ve bien. Empieza cuando alguien te encuentra, entiende lo que ofreces <img src="img/trabajos/quilombo-2.webp" alt=""> y te escribe sin tener que llamarte tres veces.</p>
+    </section>
+
+    <section class="pw-can">
+      <p class="pw-kicker">Lo que la web pone en marcha</p>
+      <h2>Una web con trabajo detrás.</h2>
+      <article class="pw-row"><b>01</b><h3>Encontrar</h3><p>Preparada para que Google sepa quién eres, qué haces y dónde estás.</p></article>
+      <article class="pw-row"><b>02</b><h3>Enseñar</h3><p>Tu carta o tus servicios, el horario y el mapa, claros desde el móvil.</p></article>
+      <article class="pw-row"><b>03</b><h3>Escribir</h3><p>Un botón de WhatsApp siempre a mano, para que preguntar cueste un toque.</p></article>
+      <article class="pw-row"><b>04</b><h3>Contestar</h3><p>Con automatización, las preguntas de siempre se responden solas.</p></article>
+    </section>
+
+    <div class="pw-marquee" aria-hidden="true"><div><span>Encontrar</span><span>Enseñar</span><span>Escribir</span><span>Contestar</span><span>Encontrar</span><span>Enseñar</span><span>Escribir</span><span>Contestar</span></div></div>
+
+    <section class="pw-shelf" id="en-directo">
+      <p class="pw-kicker">Trabajo real</p>
+      <h2>Webs que puedes abrir ahora.</h2>
+      <div class="pw-filters" role="group" aria-label="Filtrar webs"><button type="button" data-f="all" aria-pressed="true">Todas</button><button type="button" data-f="bar" aria-pressed="false">Bares</button><button type="button" data-f="asador" aria-pressed="false">Asadores</button></div>
+      <div class="pw-rack" role="tablist" aria-label="Webs de clientes">
+        <button class="pw-spine web-pick s1" type="button" role="tab" aria-selected="true" data-src="https://barelquilombo.com/" data-cat="bar"><b>01</b><strong>El Quilombo</strong><small>Bar · El Boalo</small></button>
+        <button class="pw-spine web-pick s2" type="button" role="tab" aria-selected="false" data-src="https://laparadadehoyo.com/" data-cat="bar"><b>02</b><strong>La Parada de Hoyo</strong><small>Bar · Hoyo de Manzanares</small></button>
+        <button class="pw-spine web-pick s3" type="button" role="tab" aria-selected="false" data-src="https://lacampanaasadorelboalo.com/" data-cat="asador"><b>03</b><strong>La Campana Asador</strong><small>Asador · El Boalo</small></button>
+        <a class="pw-spine yours" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20web%20para%20mi%20negocio"><b>04</b><strong>Tu negocio</strong><small>Hueco libre</small></a>
+      </div>
+      <p class="pw-hint">Pulsa un lomo para abrir la web</p>
+      <div class="phone-stage">
+        <div class="phone"><div class="phone-screen">
+          <div class="status-bar" aria-hidden="true"><span>9:41</span><span class="icons"><i class="sig"></i><i class="bat"></i></span></div>
+          <div class="phone-view" id="phoneView"><div class="phone-loading" id="phoneLoading">Cargando web…</div><iframe id="phoneFrame" title="Web de ejemplo dentro de un móvil" loading="lazy"></iframe></div>
+        </div></div>
+        <p class="phone-caption">Web real de un cliente de Lace. <a id="phoneOpen" href="https://barelquilombo.com/" target="_blank" rel="noopener">Abrir en pantalla completa ↗</a></p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <div class="offer">
-          <div>
-            <p class="eyebrow">Qué incluye</p>
-            <h2 class="serif">Pensada para el móvil y hecha para tu negocio.</h2>
-            <p class="lead" style="font-size:15px">Me cuentas qué haces, el horario, la ubicación y me pasas unas fotos. Te digo el precio cerrado antes de empezar.</p>
-          </div>
-          <ul class="check-list">
-            <li>Diseño personalizado, no una plantilla genérica</li>
-            <li>Servicios o carta, horario y ubicación</li>
-            <li>Botón directo para reservar por WhatsApp o llamar</li>
-            <li>Mapa e indicaciones para llegar</li>
-            <li>Reseñas y fotos de tu negocio</li>
-            <li>Publicación y entrega lista para compartir</li>
-          </ul>
+    <section class="pw-plans" id="precios">
+      <p class="pw-kicker">Planes · pago único en dos partes</p>
+      <h2>Elige hasta dónde llega tu web.</h2>
+      <div class="pw-plans-in">
+        <div class="pw-tabs" role="tablist" aria-label="Planes"><i class="pw-pill" aria-hidden="true"></i>
+          <button type="button" role="tab" aria-selected="true" aria-controls="pwPlan0">Web<small>350 €</small></button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="pwPlan1">Web + WhatsApp<small>450 €</small></button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="pwPlan2">A medida<small>750 €</small></button>
         </div>
-        <div class="timeline" aria-label="Proceso aproximado para crear la página web">
-          <article class="timeline-item"><span class="time">0:00</span><h3>Me cuentas tu negocio</h3><p>Por WhatsApp: qué haces, horario, dirección y algunas fotos.</p></article>
-          <article class="timeline-item"><span class="time">0:30</span><h3>Diseño y textos</h3><p>Defino el estilo y preparo el contenido contigo.</p></article>
-          <article class="timeline-item"><span class="time">3:30</span><h3>Te la enseño</h3><p>La revisas desde el móvil y me dices qué ajustar.</p></article>
-          <article class="timeline-item"><span class="time">4:30</span><h3>Lista para publicar</h3><p>Aplicamos los cambios acordados y te la entrego.</p></article>
+        <div class="pw-plan" role="tabpanel" id="pwPlan0">
+          <p class="pw-price"><span class="pw-num" data-n="350">350</span><span>€</span></p>
+          <p class="pw-half">Pago único en 2 partes: 175 € al empezar y 175 € al publicar</p>
+          <p class="pw-nofee">Sin cuota mensual · precios sin IVA</p>
+          <p class="pw-tag">Para que te encuentren y te escriban.</p>
+          <ul><li>Diseño a medida, no una plantilla</li><li>Pensada para el móvil</li><li>Carta o servicios, horario y mapa</li><li>Botón para escribirte o llamarte</li></ul>
+          <a class="pw-btn solid" href="https://wa.me/34614443890?text=Hola%2C%20me%20interesa%20el%20plan%20Web%20de%20350%20%E2%82%AC">Quiero este plan <span aria-hidden="true">→</span></a>
         </div>
-        <p class="fine-print">Plazo orientativo de menos de 5 horas; depende de recibir a tiempo el contenido y las revisiones acordadas.</p>
+        <div class="pw-plan" role="tabpanel" id="pwPlan1" hidden>
+          <p class="pw-price"><span class="pw-num" data-n="450">450</span><span>€</span></p>
+          <p class="pw-half">Pago único en 2 partes: 225 € al empezar y 225 € al publicar</p>
+          <p class="pw-nofee">Sin cuota mensual · precios sin IVA</p>
+          <p class="pw-tag">Para dejar de contestar siempre lo mismo.</p>
+          <ul><li>Todo lo del plan Web</li><li>Respuestas automáticas a las preguntas de siempre</li><li>Recordatorios de citas</li><li>Automatización con 7 días de prueba gratis</li></ul>
+          <a class="pw-btn solid" href="https://wa.me/34614443890?text=Hola%2C%20me%20interesa%20el%20plan%20Web%20%2B%20WhatsApp%20de%20450%20%E2%82%AC">Quiero este plan <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="pw-plan" role="tabpanel" id="pwPlan2" hidden>
+          <p class="pw-price"><span class="pw-from">Desde</span><span class="pw-num" data-n="750">750</span><span>€</span></p>
+          <p class="pw-half">Pago único en 2 partes: 375 € al empezar y 375 € al publicar</p>
+          <p class="pw-nofee">Sin cuota mensual · precios sin IVA</p>
+          <p class="pw-tag">Para automatizar lo que te quita horas.</p>
+          <ul><li>Todo lo del plan Web + WhatsApp</li><li>Automatizaciones a medida de tu negocio</li><li>Vemos juntos qué tarea quitarte primero</li></ul>
+          <a class="pw-btn solid" href="https://wa.me/34614443890?text=Hola%2C%20me%20interesa%20el%20plan%20A%20medida">Quiero este plan <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="pw-incl">
+        <p class="pw-kicker">Incluido en cualquier plan</p>
+        <ul><li>Precio cerrado antes de empezar</li><li>Preparada para que Google la encuentre</li><li>Cambios pequeños incluidos: carta, horario y fotos</li><li>Sin cuotas ni permanencia</li></ul>
       </div>
     </section>
 
-    <section class="section" id="en-directo">
-      <div class="wrap">
-        <div class="live-webs">
-          <div>
-            <div class="section-head" style="margin-bottom:26px">
-              <p class="eyebrow">Webs en directo</p>
-              <h2>Una web de verdad, funcionando.</h2>
-              <p>Elige una de las webs que hemos hecho para bares y restaurantes de la sierra y úsala dentro del móvil, igual que la verían sus clientes.</p>
-            </div>
-            <ul class="web-list" role="tablist" aria-label="Webs de ejemplo">
-              <li><button class="web-pick" role="tab" aria-selected="true" data-src="https://barelquilombo.com/"><strong>El Quilombo</strong><small>Bar · El Boalo</small><span class="tag">Cliente</span></button></li>
-              <li><button class="web-pick" role="tab" aria-selected="false" data-src="https://laparadadehoyo.com/"><strong>La Parada de Hoyo</strong><small>Bar · Hoyo de Manzanares</small><span class="tag">Cliente</span></button></li>
-              <li><button class="web-pick" role="tab" aria-selected="false" data-src="https://lacampanaasadorelboalo.com/"><strong>La Campana Asador</strong><small>Asador · El Boalo</small><span class="tag">Cliente</span></button></li>
-            </ul>
-            <div class="proof-row">
-              <div><b>&lt; 5 h</b><span>de encargo a web publicada</span></div>
-              <div><b>0 €</b><span>al mes, sin cuotas</span></div>
-              <div><b>100%</b><span>pensadas para el móvil</span></div>
-            </div>
-          </div>
-          <div class="phone-stage">
-            <div class="phone">
-              <div class="phone-screen">
-                <div class="status-bar" aria-hidden="true"><span>9:41</span><span class="icons"><i class="sig"></i><i class="bat"></i></span></div>
-                <div class="phone-view" id="phoneView">
-                  <div class="phone-loading" id="phoneLoading">Cargando web…</div>
-                  <iframe id="phoneFrame" title="Web de ejemplo dentro de un móvil" loading="lazy"></iframe>
-                </div>
-              </div>
-            </div>
-            <p class="phone-caption">Web real de un cliente de Lace. <a id="phoneOpen" href="https://barelquilombo.com/" target="_blank" rel="noopener">Abrir en pantalla completa ↗</a></p>
-          </div>
+    <section class="pw-steps">
+      <div class="pw-stick">
+        <p class="pw-kicker">Cómo trabajamos</p>
+        <h2>Seis pasos. Sin sorpresas.</h2>
+        <ol class="pw-dots" aria-hidden="true"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li></ol>
+        <div class="pw-deck">
+          <article class="pw-card"><b>1</b><h3>Hablamos 15 minutos</h3><p>Por WhatsApp, llamada o en persona. Nos cuentas qué necesitas.</p></article>
+          <article class="pw-card"><b>2</b><h3>Precio cerrado y primera mitad</h3><p>Sabes qué vamos a hacer y cuánto cuesta antes de tocar nada.</p></article>
+          <article class="pw-card"><b>3</b><h3>Nos pasas tu material</h3><p>Logo, fotos, textos y horario. Lo que ya tengas.</p></article>
+          <article class="pw-card"><b>4</b><h3>La ves en tu móvil</h3><p>Te enseñamos tu web funcionando para que la recorras con calma.</p></article>
+          <article class="pw-card"><b>5</b><h3>Ajustamos</h3><p>Nos dices qué cambiar y lo dejamos a tu gusto.</p></article>
+          <article class="pw-card"><b>6</b><h3>Publicamos y pagas la otra mitad</h3><p>Tu web, en tu dominio, cuando tú la apruebas.</p></article>
         </div>
+        <div class="pw-bar" aria-hidden="true"><i></i></div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que suelen preguntarme.</h2></div>
-        <div class="faq"><details><summary>¿Cuánto cuesta?</summary><p>Depende de lo que necesites: no es lo mismo una web con la carta y el horario que una con pedidos por WhatsApp. Te digo el precio cerrado antes de empezar, se paga una sola vez y es bastante menos de lo que cobra una agencia.</p></details><details><summary>¿Tengo que pagar algo cada mes?</summary><p>No. Pagas una sola vez. Antes de empezar te digo si hay algún coste externo, por ejemplo si quieres un dominio propio (tunegocio.com).</p></details><details><summary>¿Y si no me gusta cómo queda?</summary><p>Antes de empezar cerramos qué lleva la web y cuánto cuesta. La revisas desde el móvil y me dices qué cambiar antes de publicarla.</p></details><details><summary>¿Qué necesito darte?</summary><p>Lo que ya tienes: qué ofreces (carta o servicios), el horario, la dirección, un teléfono o WhatsApp y unas cuantas fotos. Si no tienes fotos buenas, buscamos una solución.</p></details><details><summary>Ya tengo Instagram, ¿para qué quiero web?</summary><p>Instagram no aparece bien en Google y no muestra de un vistazo la carta, el horario ni cómo llegar. La web reúne todo eso y enlaza también a tus redes.</p></details></div>
-      </div>
+    <section class="pw-faq">
+      <p class="pw-kicker">Lo que nos suelen preguntar</p>
+      <h2>Claro desde el principio.</h2>
+      <details><summary>¿Hay alguna cuota mensual?</summary><p>No. Pagas una vez, en dos partes.</p></details>
+      <details><summary>¿La web es mía?</summary><p>Sí. Un pago y es tuyo.</p></details>
+      <details><summary>¿Cuándo pago?</summary><p>La mitad para empezar y la otra mitad cuando apruebas la web y se publica.</p></details>
+      <details><summary>¿Y el dominio?</summary><p>Si ya tienes uno, usamos el tuyo. Si no, antes de empezar te decimos cuánto cuesta registrarlo y renovarlo.</p></details>
+      <details><summary>¿Qué necesito daros?</summary><p>Lo que ya tienes: qué ofreces, el horario, la dirección, un WhatsApp y unas cuantas fotos.</p></details>
     </section>
-    <section class="section">
-      <div class="wrap">
-        <div class="cta-band">
-          <h2>¿Hacemos la tuya?</h2>
-          <p>Mándame el nombre de tu negocio por WhatsApp y vemos qué necesita.</p>
-          <div class="actions"><a class="button light" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20web%20para%20mi%20negocio">Escribir por WhatsApp <span aria-hidden="true">→</span></a><a class="button ghost" href="contacto.html">Otras formas de contacto</a></div>
-        </div>
-      </div>
+
+    <section class="pw-end">
+      <h2>Tu siguiente cliente ya te está buscando.</h2>
+      <a class="pw-btn solid" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20una%20web%20para%20mi%20negocio">Cuéntanos tu proyecto <span aria-hidden="true">↗</span></a>
+      <a class="pw-btn" href="contacto.html">Otras formas de contacto</a>
     </section>
   </main>
 
@@ -139,6 +174,7 @@
   </footer>
   <a class="wa-float" id="waFloat" href="https://wa.me/34614443890?text=Hola%2C%20quiero%20hablar%20sobre%20mi%20negocio" aria-label="Escribir a Lace por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Escríbeme</span></a>
   <script src="site.js?v=12"></script>
-  <script src="ui.js?v=2"></script>
+  <script src="ui.js?v=3"></script>
+  <script src="webs.js?v=1"></script>
 </body>
 </html>
