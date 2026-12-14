@@ -217,7 +217,8 @@
   "Otras formas de contacto": "Other ways to reach us",
   "Hola, me interesa el plan Web de 350 €": "Hi, I'm interested in the €350 Website plan",
   "Hola, me interesa el plan Web + WhatsApp de 450 €": "Hi, I'm interested in the €450 Website + WhatsApp plan",
-  "Hola, me interesa el plan A medida": "Hi, I'm interested in the Custom plan"
+  "Hola, me interesa el plan A medida": "Hi, I'm interested in the Custom plan",
+  "WhatsApp o email": "WhatsApp or email"
  },
  "rules": [
   [

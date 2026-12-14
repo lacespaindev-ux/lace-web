@@ -4,7 +4,7 @@ Web de Lace, el negocio de Rubén (webs y automatizaciones para empresas y negoc
 
 ## Estructura
 - Páginas: `index.html`, `webs.html`, `automatizaciones.html`, `trabajos.html`, `quienes-somos.html`, `contacto.html`. Cabecera y pie están repetidos en cada página: un cambio de menú o pie va en todas.
-- `style.css` y `site.js` compartidos. Al cambiarlos, subir el `?v=N` de sus enlaces en todas las páginas para saltar la caché (`style.css` va por `v=16`, `site.js` por `v=12`).
+- `style.css` y `site.js` compartidos. Al cambiarlos, subir el `?v=N` de sus enlaces en todas las páginas para saltar la caché (`style.css` va por `v=17`, `site.js` por `v=13`).
 - `aviso-legal.html`, `privacidad.html`, `cookies.html`: páginas legales (LSSI/RGPD), enlazadas en el pie de todas las páginas (clase `.legal-foot-links`). El NIF y el domicilio del titular están marcados como pendientes (clase `.pending`) hasta que Rubén los facilite — no inventar esos datos.
 - Paleta: blanco y negro (`#fff`, `#0a0a0a`, grises); el único color son las webs de clientes y sus fotos. Logo: cordón en un trazo (`.brand-mark`) + «lace» en Archivo. Tipografías Instrument Serif (titulares, segunda parte en cursiva con <em>), Archivo y Space Mono.
 
@@ -16,6 +16,7 @@ Web de Lace, el negocio de Rubén (webs y automatizaciones para empresas y negoc
 - El móvil de muestra simula una pantalla de 430 px (`.phone-view iframe { width: 430px }` y `view.clientWidth / 430` en `site.js`), para que los botones de las webs de clientes salgan en línea.
 - Precios (14 dic 2026, decisión de Rubén): Web 350 €, Web + WhatsApp 450 €, A medida desde 750 €; pago único en 2 mitades, sin cuota mensual, precios sin IVA. Están en `webs.html`.
 - `webs.html` sigue la estructura de la página de webs de riverostudio.es (con textos propios): `webs.css` + `webs.js` (se carga después de `ui.js`). No pasa por `build_dark.py`. La estantería `.pw-rack` lleva un lomo `.web-pick` por cliente real; cada cliente nuevo añade el suyo. No prometer 3 diseños en 3 días, panel/métricas, reseñas o Instagram en vivo ni tienda online: Rubén no lo ha confirmado.
+- El botón flotante (`#waFloat`) es solo el icono de WhatsApp (de Simple Icons), sin texto.
 - Contacto público de Lace: solo el WhatsApp 614 44 38 90. Nunca el número personal de Rubén.
 - El chat de la portada usa el proxy de Cloudflare `lace-chat-proxy`; nunca poner claves de API en el código.
 

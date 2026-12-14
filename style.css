@@ -1083,3 +1083,9 @@ html[data-theme=dark] .ui-btn{background:#171717;color:#f2f2f2;border-color:#333
 .orb:hover .oi{scale:1.12;transition:scale .3s}
 @media (prefers-reduced-motion:reduce){.oi *{animation:none!important}}
 .wk-sec .v2-h2{margin-inline:auto;text-align:center}
+
+/* Botón flotante de WhatsApp: solo el icono */
+.wa-float,.wa-float.show:hover{width:56px;height:56px;padding:0;justify-content:center;border-radius:50%;right:18px;bottom:calc(18px + env(safe-area-inset-bottom))}
+.wa-float svg{width:28px;height:28px}
+.home .wa-float{right:24px;bottom:24px}
+@media (max-width:600px){.wa-float,.wa-float.show:hover,.home .wa-float{width:52px;height:52px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom))}.wa-float svg{width:26px;height:26px}}
