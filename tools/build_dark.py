@@ -2,7 +2,7 @@
 import re,pathlib,tinycss2
 root=pathlib.Path(__file__).resolve().parent.parent
 PROP=re.compile(r'^(color|background(-color|-image)?|border(-(top|right|bottom|left|block|inline))?(-color)?|fill|stroke|outline(-color)?|--.+)$')
-SKIP=('.intro','.orb-art','.oi','.wk-dom','.phone','.ui-')
+SKIP=('.intro','.orb-art','.oi','.i-','.wk-dom','.phone','.ui-')
 def inv(v): return max(13,255-v)
 def hx(m):
     h=m.group(1)

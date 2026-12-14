@@ -454,11 +454,6 @@ html[data-theme=dark] .que-list li+li{border-left:1px solid var(--line)}
 html[data-theme=dark] .que-list span{color:var(--muted)}
 html[data-theme=dark] .wk-sec{border-top:1px solid var(--line);background:#0d0d0d}
 html[data-theme=dark] .wk-lead{color:var(--muted)}
-html[data-theme=dark] .i-web .dot{fill:currentColor;stroke:none}
-html[data-theme=dark] .i-web .l3{fill:currentColor}
-html[data-theme=dark] .i-web .cur{fill:#0d0d0d;stroke:#f5f5f5}
-html[data-theme=dark] .i-chat .t{fill:currentColor;stroke:none}
-html[data-theme=dark] .i-work .c rect{fill:#f5f5f5}
 html[data-theme=dark]{color-scheme:dark}
 html[data-theme=dark] body{background:#0d0d0d;color:#f2f2f2}
 html[data-theme=dark] .final-cta,html[data-theme=dark] .cta-band{--forest:#1a1a1a;--ink:#f2f2f2;--on-forest:#f2f2f2;background:#171717;color:#f2f2f2;border-block:1px solid #2a2a2a}
