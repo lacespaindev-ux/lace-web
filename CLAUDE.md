@@ -4,9 +4,9 @@ Web de Lace, el negocio de Rubén (webs y automatizaciones para negocios locales
 
 ## Estructura
 - Páginas: `index.html`, `webs.html`, `automatizaciones.html`, `trabajos.html`, `quienes-somos.html`, `contacto.html`. Cabecera y pie están repetidos en cada página: un cambio de menú o pie va en todas.
-- `style.css` y `site.js` compartidos. Al cambiarlos, subir el `?v=N` de sus enlaces en todas las páginas para saltar la caché (`style.css` va por `v=10`, `site.js` por `v=6`).
+- `style.css` y `site.js` compartidos. Al cambiarlos, subir el `?v=N` de sus enlaces en todas las páginas para saltar la caché (`style.css` va por `v=11`, `site.js` por `v=7`).
 - `aviso-legal.html`, `privacidad.html`, `cookies.html`: páginas legales (LSSI/RGPD), enlazadas en el pie de todas las páginas (clase `.legal-foot-links`). El NIF y el domicilio del titular están marcados como pendientes (clase `.pending`) hasta que Rubén los facilite — no inventar esos datos.
-- Paleta: arena `#f3efe6`, verde bosque `#1f3a2e`, terracota `#b5502a`. Tipografías Bricolage Grotesque, Archivo y Space Mono.
+- Paleta: arena `#f3efe6`, verde bosque `#1f3a2e`, terracota `#b5502a`. Tipografías Instrument Serif (titulares, segunda parte en cursiva con <em>), Archivo y Space Mono.
 
 ## Contenido decidido por Rubén
 - `trabajos.html`: un bloque por cliente real, con su web en directo dentro de un móvil. Es un carrusel horizontal de móviles (`.work-rail`, una `.work-slide` por cliente): El Quilombo, La Parada de Hoyo y La Campana Asador. Cada cliente nuevo que cierre se añade como otra `.work-slide`.
@@ -16,6 +16,8 @@ Web de Lace, el negocio de Rubén (webs y automatizaciones para negocios locales
 - El chat de la portada usa el proxy de Cloudflare `lace-chat-proxy`; nunca poner claves de API en el código.
 
 - `auditoria.html` + `auditoria.js`: auditoría gratis de 7 preguntas (la primera es el tipo de negocio y adapta el resto). Todo se calcula en el navegador, no se guarda nada; al final da nota /100, 3 áreas, 3 prioridades con «Hazlo tú» y «O te lo hacemos», plan de 7 días y botón que manda el resultado al WhatsApp de Lace. Enlazada en el mega menú, el pie y un bloque de la portada (`#auditoria`). Estilos al final de `style.css` (prefijo `.aud-`).
+
+- Carrusel curvo (`[data-arc]`, en portada y trabajos): capturas en `img/trabajos/*.webp` (840×564), solo de clientes reales. Cada cliente nuevo añade sus tarjetas en las dos páginas.
 
 ## Publicar
 Push a `main`; GitHub Pages tarda 1-2 min y puede servir la versión anterior hasta 10 min por caché.

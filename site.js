@@ -221,3 +221,88 @@
   btns.forEach(function (b) { b.addEventListener('click', function () { rail.scrollBy({ left: step() * b.dataset.dir, behavior: 'smooth' }); }); });
   rail.addEventListener('scroll', update, { passive: true }); addEventListener('resize', update); update();
 })();
+
+/* Carrusel curvo de webs */
+(function () {
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-arc]').forEach(function (arc) {
+    var stage = arc.querySelector('.arc-stage');
+    var cards = [].slice.call(stage.querySelectorAll('.arc-card'));
+    var name = arc.querySelector('.arc-name b'), kind = arc.querySelector('.arc-name span');
+    var n = cards.length, pos = 0, target = null, speed = still ? 0 : 0.22;
+    var drag = null, moved = 0, hover = false, focus = false, visible = true, last = null, current = -1;
+    function wrap(d) { return ((d % n) + n + n / 2) % n - n / 2; }
+    function draw() {
+      var w = cards[0].offsetWidth, gap = w * 0.97;
+      cards.forEach(function (c, i) {
+        var d = wrap(i - pos), a = Math.abs(d);
+        c.style.transform = 'translate3d(' + (d * gap) + 'px,0,' + (a * a * 55 - 60) + 'px) rotateY(' + (-d * 24) + 'deg)';
+        c.style.opacity = a > 2.4 ? 0 : 1;
+        c.style.visibility = a > 2.6 ? 'hidden' : 'visible';
+        c.style.zIndex = Math.round(10 - a * 2);
+        c.tabIndex = a < 1.5 ? 0 : -1;
+      });
+      var near = ((Math.round(pos) % n) + n) % n;
+      if (near !== current) { current = near; name.textContent = cards[near].dataset.name; kind.textContent = cards[near].dataset.kind; }
+    }
+    function tick(t) {
+      var dt = last === null ? 0 : Math.min((t - last) / 1000, 0.05); last = t;
+      if (target !== null) {
+        pos += (target - pos) * Math.min(dt * 8, 1);
+        if (Math.abs(target - pos) < 0.002) { pos = target; target = null; }
+      } else if (!drag && !hover && !focus) pos += speed * dt;
+      draw();
+      if (visible) requestAnimationFrame(tick); else last = null;
+    }
+    stage.addEventListener('pointerdown', function (e) { if (e.button) return; drag = { x: e.clientX, pos: pos }; moved = 0; target = null; });
+    addEventListener('pointermove', function (e) {
+      if (!drag) return;
+      var dx = e.clientX - drag.x; moved = Math.max(moved, Math.abs(dx));
+      pos = drag.pos - dx / (cards[0].offsetWidth * 0.97);
+      if (moved > 6) stage.classList.add('is-drag');
+    });
+    function end() { if (!drag) return; drag = null; stage.classList.remove('is-drag'); if (moved > 6) target = Math.round(pos); }
+    addEventListener('pointerup', end); addEventListener('pointercancel', end);
+    cards.forEach(function (c, i) {
+      c.addEventListener('click', function (e) {
+        var d = wrap(i - pos);
+        if (moved > 6) { e.preventDefault(); return; }
+        if (Math.abs(d) > 0.5) { e.preventDefault(); target = pos + d; }
+      });
+      c.addEventListener('focus', function () { if (c.matches(':focus-visible')) { focus = true; target = pos + wrap(i - pos); } });
+      c.addEventListener('blur', function () { focus = false; });
+      c.addEventListener('dragstart', function (e) { e.preventDefault(); });
+    });
+    stage.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hover = true; });
+    stage.addEventListener('pointerleave', function () { hover = false; });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (en) {
+        var was = visible; visible = en[0].isIntersecting;
+        if (visible && !was) requestAnimationFrame(tick);
+      }).observe(arc);
+    }
+    addEventListener('resize', draw); draw(); requestAnimationFrame(tick);
+  });
+})();
+
+/* Línea de pasos */
+(function () {
+  var lists = document.querySelectorAll('.steps3');
+  if (!('IntersectionObserver' in window)) { lists.forEach(function (l) { l.classList.add('go'); }); return; }
+  var io = new IntersectionObserver(function (en) {
+    en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('go'); io.unobserve(e.target); } });
+  }, { threshold: 0.35 });
+  lists.forEach(function (l) { io.observe(l); });
+})();
+
+/* Botón de WhatsApp con texto giratorio */
+(function () {
+  var wa = document.getElementById('waFloat');
+  if (!wa) return;
+  var icon = wa.querySelector('svg');
+  var core = document.createElement('span'); core.className = 'core'; core.appendChild(icon);
+  wa.textContent = '';
+  wa.insertAdjacentHTML('afterbegin', '<svg class="ring" viewBox="0 0 104 104" aria-hidden="true"><path id="waPath" fill="none" d="M52 52m-40 0a40 40 0 1 1 80 0a40 40 0 1 1-80 0"/><text><textPath href="#waPath" textLength="248">ESCRÍBEME · MUESTRA GRATIS ·</textPath></text></svg>');
+  wa.appendChild(core);
+  wa.classList.add('wa-round');
+})();
